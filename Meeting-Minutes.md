@@ -12,3 +12,10 @@
 **Start Time:** 09:21 PM
 
 **End Time:** 10:29 PM 
+
+
+**Decisions**
+    - We will use the Programming Language **“JAVA” **, Framework **“Android”.**
+    - We will use **“ javadoc”** or** “Document! X” **tool for documentation.
+    - Coding Standards :** Shaikh, Nishat**
+    - Documentation Tools: **Rahat, Amrin, Faisal.**
