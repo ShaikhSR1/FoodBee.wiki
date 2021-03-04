@@ -15,7 +15,7 @@
 
 
 **Decisions**
-    - We will use the Programming Language **“JAVA” **, Framework **“Android”.**
-    - We will use **“ javadoc”** or** “Document! X” **tool for documentation.
-    - Coding Standards :** Shaikh, Nishat**
-    - Documentation Tools: **Rahat, Amrin, Faisal.**
+    - We will use the Programming Language **“JAVA” **, Framework **“Android”.**\n
+    - We will use **“ javadoc”** or** “Document! X” **tool for documentation.\n
+    - Coding Standards :** Shaikh, Nishat**\n
+    - Documentation Tools: **Rahat, Amrin, Faisal.**\n
