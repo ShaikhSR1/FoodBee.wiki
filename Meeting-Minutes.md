@@ -3,11 +3,11 @@
 **Location:** Virtual Platform.
 
 **Attendees:** 
-    * Abdullah-Al-Shaikh(328)
-    * Asraf Ullah Rahat(318) 
-    * Jannatul Ferdaws Amrin(2320) 
-    * Jubair Al Faisal(340)
-    * Nishat Tasnim(296)
+    1. Abdullah-Al-Shaikh(328)
+    2. Asraf Ullah Rahat(318) 
+    3. Jannatul Ferdaws Amrin(2320) 
+    4. Jubair Al Faisal(340)
+    5. Nishat Tasnim(296)
 
 **Start Time:** 09:21 PM
 
