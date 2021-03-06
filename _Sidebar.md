@@ -1,6 +1,7 @@
-## Meetings
-[Meeting Minutes-1](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Minutes)
+## <details><summary> Meetings</summary>
 
+[Meeting Minutes-1](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Minutes)
+</details>
 ## Coding Standards
 [Naming Covention](https://github.com/ShaikhSR1/FoodBee/wiki/Naming-Variables-&-Functions)
 
