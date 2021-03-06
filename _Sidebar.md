@@ -1,3 +1,3 @@
 ## Coding Standards
-    [Variables]
+    [Variables](https://github.com/ShaikhSR1/FoodBee/wiki/Variables)
     [Functions & Method]
