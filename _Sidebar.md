@@ -1,3 +1,3 @@
-# Coding Standards
-*    ## [Variables]
-*    ## [Functions & Method]
+## Coding Standards
+    [Variables]
+    [Functions & Method]
