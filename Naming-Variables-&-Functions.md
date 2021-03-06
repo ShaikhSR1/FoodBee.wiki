@@ -1,13 +1,13 @@
-## Naming conventions for local variables, global variables, constants and functions:
+#### Naming conventions for local variables, global variables, constants and functions:
 ***
-# Variables
+## Variables
 
 *    Meaningful and understandable variable name helps anyone to understand the reason for using it.
 *    It is better to avoid the use of digits in variable names.
 
 
 
-    ### Local variables: 
+### Local variables: 
 -    **Local variables** should be named using **camel case lettering** starting with a small letter  
 
 ```java
@@ -25,7 +25,6 @@ private int localData;
 ```java
 protected int localData;
 ``` 
-***
 
 ### Global variables: 
 -    **Global variables** names should start with a capital letter 
@@ -35,11 +34,11 @@ public int GlobalData;
 ```
 *** 
 
-### Constants: 
+## Constants: 
 -    **Constant** names should be formed using capital letters only (e.g. **CONSDATA**)
 ***
 
-### Class:
+## Class:
 -    It should start with the uppercase letter.
 -    It should be a noun such as Color, Button, System, Thread, etc.
 -    Use appropriate words, instead of acronyms.
@@ -53,7 +52,7 @@ public class Employee
 ***
 
 
-### Interface 
+## Interface 
 -    It should start with the uppercase letter.
 -    It should be an adjective such as Runnable, Remote, ActionListener.
 -    Use appropriate words, instead of acronyms.
@@ -66,17 +65,16 @@ interface Printable
 ```
 ***
 
-### Method
-
--   It should start with lowercase letter.
--   It should be a verb such as main(), print(), println().
--   If the name contains multiple words, start it with a lowercase letter followed by an uppercase letter such as actionPerformed().
+## Method
+-    The name of the function must describe the reason for using the function clearly and briefly
+-    It should be named in **camel casing**
+-    So our function should start with a verb.
 
 ```java
 class Employee  
 {  
     //method  
-    void draw()  
+    void setName()  
     {  
         //code snippet  
     }  
@@ -84,7 +82,7 @@ class Employee
 ```
 ***
 
-### Package
+## Package
 
 -    It should be a lowercase letter such as java, lang.
 -    If the name contains multiple words, it should be separated by dots (.) such as java.util, java.lang.
