@@ -7,7 +7,7 @@
 
 
 
-### Local variables: 
+    ### Local variables: 
 -    **Local variables** should be named using **camel case lettering** starting with a small letter  
 
 ```java
