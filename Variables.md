@@ -2,7 +2,8 @@
 
     Meaningful and understandable variable name helps anyone to understand the reason for using it.
 
-*    **Local variables** should be named using **camel case lettering** starting with a small letter (e.g. **localData**) 
+*    **Local variables**: should be named using **camel case lettering** starting with a small letter  
+    `int **localData**` 
 
 *    **Global variables** names should start with a capital letter (e.g. **GlobalData**).
 
