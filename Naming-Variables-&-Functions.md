@@ -1,7 +1,11 @@
 ## Naming conventions for local variables, global variables, constants and functions:
-
-    Meaningful and understandable variable name helps anyone to understand the reason for using it.
 ***
+# Variables
+
+*    Meaningful and understandable variable name helps anyone to understand the reason for using it.
+*    It is better to avoid the use of digits in variable names.
+
+
 
 ### Local variables: 
 -    **Local variables** should be named using **camel case lettering** starting with a small letter  
