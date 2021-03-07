@@ -1,6 +1,7 @@
 ### <details><summary> Meetings</summary>
 * [Meeting Agenda-1](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Agenda-1)
 * [Meeting Minutes-1](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Minutes)
+* [Meeting Agenda-2](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Agenda-2)
 </details>
 
 ## Coding Standards
