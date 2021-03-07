@@ -1,5 +1,5 @@
 ### <details><summary> Meetings</summary>
-[Meeting Agenda-1](https://github.com/ShaikhSR1/FoodBee.wiki.git)
+[Meeting Agenda-1](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Agenda-1)
 [Meeting Minutes-1](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Minutes)
 </details>
 
