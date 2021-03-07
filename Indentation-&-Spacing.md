@@ -6,3 +6,6 @@
 * In **Android Studio**  `Settings` > `Editor` > `Code Style` > `Java` untick the *Use tab character*  
 
 * Then set `Tab Size` to 4 and `Indent` to 4 and apply the changes.
+
+
+![tab](https://github.com/ShaikhSR1/FoodBee/blob/main/Git%20Resources/tab.jpg)
