@@ -1,6 +1,5 @@
 ## Meeting Agenda
 
-Meeting Agenda
 
 Date/Location: 28-February-2021 at 10:00 pm using the following Zoom link.
 https://zoom.us/j/98209031182?pwd=bmtjamw5OFcwbk5naXpJNFh3ajNPUT09 
