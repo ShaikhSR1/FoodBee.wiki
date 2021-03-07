@@ -5,5 +5,6 @@
 
 ## Coding Standards
 * [Naming Covention](https://github.com/ShaikhSR1/FoodBee/wiki/Naming-Variables-&-Functions)
+* [Identifiers](https://github.com/ShaikhSR1/FoodBee/wiki/Identifiers)
 * [Comments](https://github.com/ShaikhSR1/FoodBee/wiki/Comments)
 * [Indentation & Spacing](https://github.com/ShaikhSR1/FoodBee/wiki/Indentation-&-Spacing)
