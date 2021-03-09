@@ -61,3 +61,6 @@ It can generate an on-line documentation browser (in HTML) and/or an off-line re
 - If a user wants to do documentation outside the IDE and run non-Java tooling then **Doxygen** is worth a try since it doesn't require any change to _Java_ code.
 
 - As **Doxygen** supports multiple languages it is better to use this tool whereas **Javadoc** supports only _Java_.
+
+
+For the above discussions we see that Doxygen has upper hands on JabaDoc. That's why , we have chosen Doxygen for our software.
