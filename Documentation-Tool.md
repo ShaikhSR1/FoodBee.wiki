@@ -23,6 +23,8 @@ It generates API documentation. It parses the declarations and documentation in 
 
 # _**Comparison of JavaDoc & Doxygen**_
 
+***
+
 - The biggest advantage of using **Doxygen** is that it will have consistency throughout the source code documentation. It can also help to generate code structure using the undocumented source files. All one needs to do is configure it accordingly.
 **Doxygen** has a number of features that **JavaDoc** does not offer, e.g. the class diagrams for the hierarchies and the cooperation context, more summary pages, optional source-code browsing (cross-linked with the documentation), additional tag support such as @todo on a separate page and it can generate output in TeX and PDF format.It also allows a lot of visual customization.
 
