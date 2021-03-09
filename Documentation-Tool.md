@@ -33,7 +33,7 @@ It can generate an on-line documentation browser (in HTML) and/or an off-line re
 
 **Advantages:**
 
-* Supports the class diagrams for the hierarchies and the cooperation context, more summary pages, optional source-code browsing (cross-linked with the documentation), additional tag support such as @todo on a separate page.
+* Supports the class diagrams for the hierarchies and the cooperation context, more summary pages, optional source-code browsing ( cross-linked with the documentation ), additional tag support such as @todo on a separate page.
 * Visualizes the relations between the various elements by means of include dependency graphs, inheritance diagrams, and collaboration diagrams, which are all generated automatically.
 * Have consistency throughout your source code documentation.
 * Generate code structure using the undocumented source files. All the user needs to do is configure it accordingly.
