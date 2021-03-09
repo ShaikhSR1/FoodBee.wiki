@@ -21,6 +21,27 @@ It generates API documentation. It parses the declarations and documentation in 
 * Takes time to write and needs to manage as code functionality changes.
 
 
+
+
+# _**Doxygen**_
+Doxygen is a great tool for generating documentation from source code. It can cross reference documentation and code, so that the reader of a document can easily refer to the actual code. The tool is aimed at C++, but it can also be used with PHP, Java, Python, etc.
+Usage:
+It can generate an on-line documentation browser (in HTML) and/or an off-line reference manual (in $\mbox{\LaTeX}$) from a set of documented source files. There is also support for generating output in RTF (MS-Word), PostScript, hyperlinked PDF, compressed HTML, and Unix man pages.User can configure doxygen to extract the code structure from undocumented source files. This is very useful to quickly find the user's way in large source distributions. Users can also use doxygen for creating normal documentation.
+Advantages:
+Supports the class diagrams for the hierarchies and the cooperation context, more summary pages, optional source-code browsing (cross-linked with the documentation), additional tag support such as @todo on a separate page.
+Visualizes the relations between the various elements by means of include dependency graphs, inheritance diagrams, and collaboration diagrams, which are all generated automatically.
+Have consistency throughout your source code documentation.
+Generate code structure using the undocumented source files. All the user needs to do is configure it accordingly.
+The documentation is extracted directly from the sources, which makes it much easier to keep the documentation consistent with the source code.
+Can be deployed to GiHub/GitLab/Bitbucket Page.
+Disadvantages:
+It can be a pain to set up and get working correctly. but if it is set up correctly it should be able to generate PDFs, RTFs, and DocBooks, as well as HTML.
+The HTML is not organized as well by default as JavaDocs since the index.html brings up a blank page by default.
+Inline classes and static members may need special flags to be included in documentation, and if user wants to generate a PDF he/she may has to deal with hassles of their distribution of Linux not having the needed pdflatex command (e.g. Ubuntu/Mint have had problems recently) so if he/she just apt-get install it and run , may get a screen full of errors even with a simple program.
+When installing the API, Doxygen setup can be a miserable experience.
+
+
+
 # _**Comparison of JavaDoc & Doxygen**_
 
 ***
