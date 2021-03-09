@@ -1,5 +1,25 @@
 
-**Comparison of JavaDocs & Doxygen**
+# _**JavaDoc**_
+
+***
+
+JavaDoc tool is a document generator tool in Java programming language for generating standard documentation in HTML format.
+**Usage:**
+It generates API documentation. It parses the declarations and documentation in a set of source files describing classes, methods, constructors, and fields.Before using JavaDoc tool, user must include JavaDoc comments /**………………..*/ providing information about classes, methods, and constructors, etc. For creating a good and understandable document API for any java file user must write better comments for every class, method, constructor.
+ 
+**Advantages:**
+* JavaDoc Comments allow to see the method and the return value of that method on hover. This can save a lot of time when we code.
+* JavaDoc comments all the time for predefined classes designed by Oracle. For example the ArrayList, String, or Object class. This can save time of looking at the API for these classes.
+* Allows other developers to read methods and get the general idea from the user method. Developers should also read the method but the JavaDoc comments should give a good general description of user functionality.
+ 
+**Disadvantages:**
+* It can make code very messy. So, the user has to make sure the comments are concise but very detailed.
+* If not written correctly then this could confuse everyone and cause mistakes for other developers code.
+* It has limited features and ignores unknown tags.
+* Takes time to write and needs to manage as code functionality changes.
+
+
+**Comparison of JavaDoc & Doxygen**
 
 - The biggest advantage of using **Doxygen** is that it will have consistency throughout the source code documentation. It can also help to generate code structure using the undocumented source files. All one needs to do is configure it accordingly.
 **Doxygen** has a number of features that **JavaDoc** does not offer, e.g. the class diagrams for the hierarchies and the cooperation context, more summary pages, optional source-code browsing (cross-linked with the documentation), additional tag support such as @todo on a separate page and it can generate output in TeX and PDF format.It also allows a lot of visual customization.
