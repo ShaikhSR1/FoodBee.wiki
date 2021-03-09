@@ -8,4 +8,4 @@
 
 - If a user wants to do documentation outside the IDE and run non-Java tooling then **Doxygen** is worth a try since it doesn't require any change to _Java_ code.
 
-- As _Doxygen_ supports multiple languages it is better to use this tool whereas **Javadoc** supports only _Java_.
+- As **Doxygen**supports multiple languages it is better to use this tool whereas **Javadoc** supports only _Java_.
