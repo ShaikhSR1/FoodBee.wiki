@@ -13,8 +13,7 @@
 
 
 ## Documentation Tools
-* [Javadoc](https://github.com/ShaikhSR1/FoodBee/wiki/Javadoc)
-* [Document! X](https://github.com/ShaikhSR1/FoodBee/wiki/Document!-X)
+* [Documentation Tools](https://github.com/ShaikhSR1/FoodBee/wiki/Documentation-Tool)
 
 
 
