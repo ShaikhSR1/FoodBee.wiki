@@ -63,4 +63,4 @@ It can generate an on-line documentation browser (in HTML) and/or an off-line re
 - As **Doxygen** supports multiple languages it is better to use this tool whereas **Javadoc** supports only _Java_.
 
 
-## For the above discussions we see that _Doxygen _has upper hands on _JavaDoc_. That's why , we have chosen Doxygen for our software.
+### For the above discussions we see that Doxygen has upper hands on JavaDoc. That's why , we have chosen Doxygen as our documentation tool.
