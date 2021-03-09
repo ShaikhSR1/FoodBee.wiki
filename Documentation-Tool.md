@@ -6,6 +6,7 @@
 JavaDoc tool is a document generator tool in Java programming language for generating standard documentation in HTML format.
 
 **Usage:**
+
 It generates API documentation. It parses the declarations and documentation in a set of source files describing classes, methods, constructors, and fields.Before using JavaDoc tool, user must include JavaDoc comments /**………………..*/ providing information about classes, methods, and constructors, etc. For creating a good and understandable document API for any java file user must write better comments for every class, method, constructor.
  
 **Advantages:**
