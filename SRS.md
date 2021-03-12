@@ -32,13 +32,20 @@
 
 | Revision | Date | Author(s) | Description |
 | :--- | :---: | :-- | :--- |
-| 1.0 | 08.03.2021 |||
-| 2.0 | 11.03.2021 |||
-| 3.0 | 11.03.2021 |||
-| 4.0 | 11.03.2021 |||
-| 5.0 | 11.03.2021 |||
-| 6.0 | 11.03.2021 |||
-| 7.0 | 12.03.2021 |||
+| 1.0 | 09.03.2021 |Jannatul Ferdaws Amrin|Font Page|
+| 2.0 | 11.03.2021 |Abdullah-AL-Shaikh|2.1 User Classes and Characteristics|
+| 3.0 | 11.03.2021 |Jubair Al Faisal |2.4 Constraints|
+| 4.0 | 11.03.2021 |Asraf Ullah Rahat|2.3  Operating Environment|
+| 5.0 | 11.03.2021 |Jubair Al Faisal |2.5 Assumptions|
+| 6.0 | 11.03.2021 |Abdullah-AL-Shaikh|2.2 User Needs|
+| 7.0 | 12.03.2021 |Jannatul Ferdaws Amrin|Chapter 1 Introduction|
+| 8.0 | 12.03.2021 |Asraf Ullah Rahat|1.5  Risk Definition|
+| 9.0 | 12.03.2021 |Nishat Tasnim|Chapter 3 Requirements|
+| 10.0 | 12.03.2021 |All|Content Check|
+| 11.0 | 12.03.2021 |Jannatul Ferdaws Amrin|Finale Version|
+
+
+
 
 
 ***
