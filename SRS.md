@@ -250,10 +250,12 @@ of update or information.
 * **Portability:** System running on one platform can easily be converted to run another platform.
 * **Reliability:** The ability of the system to behave consistently in a user-acceptable manner when operating within the environment for which the system was intended.
 * **Availability:** The system should be available at all times, meaning the user can access it using a web browser, only restricted by the down time of the server on which the system runs.
-* **Maintainability:** A commercial database is used for maintaining the database and the applicationserver takes care of the site.
+* **Maintainability:** A commercial database is used for maintaining the database and the application server takes care of the site.
 * **Security:** Secure access of confidential data(customer information)
+* **Intuitiveness:** How simple it is to understand the interface, buttons, headings, etc.
 * **User friendly:** System should be easily used by customer.
 * **Performance:** Food ordering procedure should be fast and the delivery procedure too.
+* **Low perceived workload:** How many attempts are needed by users to accomplish a particular task.
 * **Efficient:** System should be efficient that it won’t get hang if heavy traffic of order is placed.
 * **Safety:** Data in the database of system should not loss or damage.
 * **Privacy:** Personal data of the system should not disclose to anyone.
