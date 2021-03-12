@@ -1,10 +1,5 @@
 # Contents
 
-
-***
-
-## Revision History  
-
 ### [1 Introduction](#Introduction)  
 
 * 1.1 Purpose
@@ -33,6 +28,7 @@
 * 3.2 Non Functional Requirements  
 
 ***
+# Revision History  
 
 | Revision | Date | Author(s) | Description |
 | :--- | :---: | :-- | :--- |
