@@ -19,7 +19,9 @@
 ## SRS
 
 ### Specific Requirements
-* [Loops](https://github.com/ShaikhSR1/FoodBee/wiki/Loops)
+* [Functional Requirements](https://github.com/ShaikhSR1/FoodBee/wiki/Functional Requirements)
+* [Non Functional Requirements](https://github.com/ShaikhSR1/FoodBee/wiki/Non Functional Requirements)
+
 
 
 
