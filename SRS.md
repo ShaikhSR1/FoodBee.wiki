@@ -9,7 +9,7 @@ In today’s age of fast food and take-out, many restaurants have chosen to focu
 ### 1.1 Purpose
 
 The purpose of this project is to simplify and improve the efficiency of the ordering process for both customer and restaurant, minimize manual data entry and ensure data accuracy and security during order placement process. This system will enable customers to know food ingredients before ordering, reduce restaurant’s food wastage & correct placement of orders through visual confirmation.Will improve efficiency of restaurant’s staff,eliminate paperwork and increase level of accuracy and increase speed of service,sales volume and customer satisfaction.
-
+***
 
 ### 1.2 Intended Audience
 
@@ -30,10 +30,12 @@ and assistance for their day-to-day tasks.
 
 #### Delivery Man:
 *    People who are in need of some part or full time work to deliver food.
+***
 
 ### 1.3 Intended Use
 
 Online Food Delivery system presents an interactive and up-to-date menu with all available options in an easy to use manner. Customers can choose items to place an order which will land in the Cart. Customers can view all the order details in the cart before checking out. At the end, the customer gets order confirmation details.Once the order is placed it is entered in the database and retrieved in pretty much real time. This allows Restaurant Employees to quickly go through the orders as they are received and process all orders efficiently and effectively with minimal delays and confusion. Also evaluation of restaurants by QA Manager ensures how our restaurants food quality is . Quick 24/7 delivery by our delivery man also maintained from ordered to delivered.
+***
 
 ### 1.4 Product Scope
 
@@ -71,6 +73,7 @@ technology in daily operations.
 * Broader customer reach across regions.
 * Builds a customer database to have a good relationship between restaurants and customers.
 * Gives priority to regular customers(occasional discount and free service).
+***
 
 ### 1.5 Risk Definition
 
@@ -108,6 +111,7 @@ technology in daily operations.
 * **Stuff System:** In this category, this includes all other stuffs needed in FoodBee management. Like delivery man, marketing officers, other executives. Delivery man is the main character in this class. He delivers foods and collect payments.
 * **Restaurant manager:** Is the one that provides restaurant food menu and available quota for the day. He contacts the Admin for all kind of business deals.
 * **QA Manager:** Handles all complaints and ratings from customers. It’s the QA manager’s job to make sure the overall experience and customer feedback is positive.
+***
 
 ### 2.2 User Needs
 
@@ -143,7 +147,7 @@ of update or information.
 #### QA Manager Needs:
 
 * **Access and Required connection:** The QA manager should have access to the feedback part in the system. He should be able to contact the admin and contact the customer. It’s the QA manager’s job to overview food ratings and help the customer with any kind of special needs.
-
+***
 
 ### 2.3 Operating Environment
 
@@ -159,7 +163,7 @@ of update or information.
 * **Database:** MySQL.
 
 #### Others Application: No others application is needed.
-
+***
 
 ### 2.4 Constraints
 
@@ -177,7 +181,7 @@ of update or information.
 * **Using a smartphone:** The user must have a smartphone to use the application with upgraded version.
 * **Having stable internet connection:** User must have stable internet connection.
 * **Having enough storage:** User should have enough storage to install and store other data in their device.
-
+***
 
 ### 2.5 Assumptions
 
@@ -187,4 +191,25 @@ of update or information.
 * Traffic conditions are always same when calculating delivery time.
 * System is always online.
 * User allows the cookies policy
+***
+
+
+# Chapter 3
+
+## Requirements
+
+### 3.1 Functional Requirements
+***
+### 3.2 Non Functional Requirements
+
+* **Portability:** System running on one platform can easily be converted to run another platform.
+* **Reliability:** The ability of the system to behave consistently in a user-acceptable manner when operating within the environment for which the system was intended.
+* **Availability:** The system should be available at all times, meaning the user can access it using a web browser, only restricted by the down time of the server on which the system runs.
+* **Maintainability:** A commercial database is used for maintaining the database and the applicationserver takes care of the site.
+* **Security:** Secure access of confidential data(customer information)
+* **User friendly:** System should be easily used by customer.
+* **Performance:** Food ordering procedure should be fast and the delivery procedure too.
+* **Efficient:** System should be efficient that it won’t get hang if heavy traffic of order is placed.
+* **Safety:** Data in the database of system should not loss or damage.
+* **Privacy:** Personal data of the system should not disclose to anyone.
 ***
