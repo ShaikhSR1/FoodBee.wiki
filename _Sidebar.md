@@ -18,9 +18,9 @@
 
 ## SRS
 
-### Specific Requirements
-* [Functional Requirements](https://github.com/ShaikhSR1/FoodBee/wiki/Functional-Requirements)
-* [Non Functional Requirements](https://github.com/ShaikhSR1/FoodBee/wiki/Non-Functional-Requirements)
+### 3. Specific Requirements
+* [3.1 Functional Requirements](https://github.com/ShaikhSR1/FoodBee/wiki/Functional-Requirements)
+* [3.2 Non Functional Requirements](https://github.com/ShaikhSR1/FoodBee/wiki/Non-Functional-Requirements)
 
 
 
