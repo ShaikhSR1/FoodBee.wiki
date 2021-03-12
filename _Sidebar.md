@@ -16,12 +16,9 @@
 ## Documentation Tools
 * [Chosen Documentation Tools](https://github.com/ShaikhSR1/FoodBee/wiki/Documentation-Tool)
 
+
 ## SRS
-
-### 3. Specific Requirements
-* [3.1 Functional Requirements](https://github.com/ShaikhSR1/FoodBee/wiki/Functional-Requirements)
-* [3.2 Non Functional Requirements](https://github.com/ShaikhSR1/FoodBee/wiki/Non-Functional-Requirements)
-
+* [SRS WIKI](https://github.com/ShaikhSR1/FoodBee/wiki/SRS)
 
 
 
