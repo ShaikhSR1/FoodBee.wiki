@@ -108,3 +108,82 @@ technology in daily operations.
 * **Stuff System:** In this category, this includes all other stuffs needed in FoodBee management. Like delivery man, marketing officers, other executives. Delivery man is the main character in this class. He delivers foods and collect payments.
 * **Restaurant manager:** Is the one that provides restaurant food menu and available quota for the day. He contacts the Admin for all kind of business deals.
 * **QA Manager:** Handles all complaints and ratings from customers. It’s the QA manager’s job to make sure the overall experience and customer feedback is positive.
+
+### 2.2 User Needs
+
+#### Customer Needs: 
+
+* **Mobile Approach (UI/UX):** By entering the app user should be able to get things done easier. Easy menu approach. Easy cart and order option.
+* **Quick Search:** User should be able to search food easily by dishes and restaurants.
+* **Order Status:** User should get order status of their ordered food in real time.
+* **Convenient method for payment:** The user should be able to pay for the order in different ways – cash/credit card – it allows to cover more audience and widen the target audience
+* **Quick Support:** User should have quick access to help and support in any kind of scenario.
+* **Promo Code System:** The promotion code system is an opportunity to make up for disputes with unsatisfied customers by offering gifts/promotions.
+
+#### Admin Needs: 
+
+* **System Permission:** Admin should have access to every kind of software permission that enables him to have complete control over the system.
+
+#### System Needs:
+
+* **Proper and reliable infrastructure:** A full functioning delivery service with logistics requires much effort invested in the server-side software. If there is a sudden inflow of users to the service, it will affect everything: the performance of servers and server software, network equipment, traffic, resource quota reserves, the ability of the application to handle competitive requests itself, among others.
+* **Application’s behavior:** Logging everything that happens in the system: incoming and outgoing traffic, algorithm arguments, conditions, and received results. So in any kind of internal system can be detected easily.
+* **Automated tracking:** Tracking and making forecasts is essential to troubleshoot.
+
+#### Stuff System Needs:
+
+* **Correct task on time:** Stuffs should be given proper and correct task in required time for productivity and to save the business from time related issues. Like to deliver food on right time, delivery man should be informed in proper time to collect food from restaurants and to deliver the food in time.
+
+#### Restaurant Manager Needs:
+
+* **Contact Admin:** Restaurant manager should be able to contact the system admin anytime in any kind
+of update or information.
+* **Update menus and food info:** The restaurant manager should have access to change the food menus, available food count. Also should have the option to make his shop or any food product unavailable or available at any time.
+
+#### QA Manager Needs:
+
+* **Access and Required connection:** The QA manager should have access to the feedback part in the system. He should be able to contact the admin and contact the customer. It’s the QA manager’s job to overview food ratings and help the customer with any kind of special needs.
+
+
+### 2.3 Operating Environment
+
+#### Hardware Requirements:
+
+* **RAM:** 2 gb RAM or above.
+* **Hard Disk:** 16 gb hard disk or above.
+
+#### Software Requirements:
+* **Operating System:** Android.
+* **Version:** Android 4.1 (Jelly Bean) or above.
+* *Language:** Java.
+* **Database:** MySQL.
+
+#### Others Application: No others application is needed.
+
+
+### 2.4 Constraints
+
+#### 2.4.1 Server Constrains:
+
+* **Allowing Multiple users at a time:** Server must give access to multiple users at a time to use project app and it must have the capability to take the load.
+* **Creating stable database system:** Developers may need to create the whole database system to store and retrieve data when necessary.
+* **Providing user friendly interface:** Server must have to provide a beautiful and user friendly user interface to the user for interaction.
+* **Security and authentication:** Proper security system and user data protection facility. No access without proper authentication.
+* **Only individual profile view:** System must make the interface to view only individual profile. No one without that individual user can view that user profile.
+* **Sustainability and Scalability:** The system needs to adapt to changes in requirements both within the project and external services, whether it’s a payment or a third-party restaurant system. Various APIs that support the service should work accurately together and allow the system to be scalable. The performance of servers, network, traffic, and all essential infrastructure depends on how the processes are configured.
+
+#### 2.4.2 User Constrains:
+
+* **Using a smartphone:** The user must have a smartphone to use the application with upgraded version.
+* **Having stable internet connection:** User must have stable internet connection.
+* **Having enough storage:** User should have enough storage to install and store other data in their device.
+
+
+### Assumptions
+
+* User has GPS system in their device.
+* User is able to use the system.
+* System has updated map to use GPS correctly.
+* Traffic conditions are always same when calculating delivery time.
+* System is always online.
+* User allows the cookies policy
