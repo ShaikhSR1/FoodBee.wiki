@@ -179,7 +179,7 @@ of update or information.
 * **Having enough storage:** User should have enough storage to install and store other data in their device.
 
 
-### Assumptions
+### 2.5 Assumptions
 
 * User has GPS system in their device.
 * User is able to use the system.
@@ -187,3 +187,4 @@ of update or information.
 * Traffic conditions are always same when calculating delivery time.
 * System is always online.
 * User allows the cookies policy
+***
