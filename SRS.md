@@ -99,3 +99,12 @@ technology in daily operations.
 * Stuff System
 * Restaurant manager
 * QA Manager
+
+#### User Characteristics
+
+* **Customer:** Customer is the main target of our product. This category is the most important user class. UI and UX must be made in consideration to satisfy the customer.
+* **Admin:** Another most important class. Admin handles site management, Stuff management, order related issue, restaurant management etc.
+* **System:** This is another important class. System maintain product display, product related update, delivery man distribution. System also acts as accountant.
+* **Stuff System:** In this category, this includes all other stuffs needed in FoodBee management. Like delivery man, marketing officers, other executives. Delivery man is the main character in this class. He delivers foods and collect payments.
+* **Restaurant manager:** Is the one that provides restaurant food menu and available quota for the day. He contacts the Admin for all kind of business deals.
+* **QA Manager:** Handles all complaints and ratings from customers. It’s the QA manager’s job to make sure the overall experience and customer feedback is positive.
