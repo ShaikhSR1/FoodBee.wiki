@@ -346,6 +346,69 @@ As a customer, I need to provide the shipping information so that I can get food
 * Page Error, connect to internet.
 * Order is being cancelled
 * The given phone number is unreachable so the distributive manager is not confirmed about this order. The order will be placed in a waiting queue. If the distributive manager can’t contact with the customer within 30 minutes, the order will be cancelled.
+#### 3.1.10 Payment : 
+As a customer, I should be able to pay for the service and the food.   
+#### Acceptance criteria: 
+* After confirming order customer have to pay. For this, there will be three options, how he will pay. If he/she pays online, then system will give him/her delivery details including approximate time directly. If he/she want to pay offline, then system will give him/her delivery details including approximate time too but it will be delivery man's responsibility to receive the payment and send to the authority. 
+#### Failure Criteria: 
+* Page Error, connect to internet.
+* Order is being Cancelled.
+#### 3.1.11 Delivery Info : 
+As a customer, I need a confirmation message with delivery details including approximate time after confirming order, so that I can be ready to receive the parcel. 
+#### Acceptance criteria: 
+* The system will provide a confirmation message with delivery details to customer through e-mail and mobile number after confirming order along with approximate time and delivery man’s phone number . 
+#### Failure Criteria: 
+* Invalid e-mail or unreachable phone number .  
+* Order cancel for unavailability of food or all delivery man are busy. Then through message the distributor manager will tell customer to wait or cancel order. 
+#### 3.1.12 Logout: 
+As a customer, I want to log out.
+#### Acceptance criteria :    
+* A customer can log out whenever he/she want. But need to logged in to see catalogue or to place order. Otherwise he/she can logout just clicking log out button. 
+#### Failure criteria: 
+* If there is any food in cart,  when he/she want to log out, the system will notify him/her. 
+* Network connection error.
+#### 3.1.13 Food purchase history :  
+As a customer, I want to see the food purchase history. 
+#### Acceptance criteria:
+* The system will show the customer the food purchase history where the customer can see when and which items were purchased and where the delivery was done along with order id. If he/she doesn’t purchase anything, the page remains empty. 
+#### Failure criteria :  
+* Network connection error.
+#### 3.1.14 Provide reviews and ratings:    
+As a customer, I want to provide reviews on that item which I have purchased and give ratings to their service. 
+#### Acceptance criteria:     
+*After placing at least one order, a customer can give ratings to the service. He/she can also provide reviews on that items which were purchased by him/her. 
+#### Failure criteria: 
+* The customer doesn’t take service from us. 
+* The customer wants to give reviews on that item, which was not taken by him/her yet.
+* Network connection error . 
+* Written vulgar things instead of giving proper reviews. 
+#### 3.1.15 Evaluate reviews:
+    As a QA Manager, I will manage the food ratings from the customers , so that I can find out if they are getting the food they ordered as per to their expectations, and if the restaurants are maintaining quality in their delivered food. 
+#### Acceptance criteria :   
+* Immediately after any customer gets delivery of the food the customer will be asked to give rating on our service. If customers have any objection, they can provide us the reasons. Also, in our app or website there will be page dedicated for customer dissatisfaction. And also, they can call to our help line for any information or problem related to delivery or food quality. 
+#### Failure criteria : 
+* QA manager is not available. 
+* Network connection error. 
+* There is no reviews to evaluate.
+#### 3.1.16 Business Deal :        
+As a restaurant manager, I want to do business with you. So that people can purchase our food through you and we will get profit. 
+#### Acceptance criteria : 
+* The restaurant manager have to sign up providing required information. 
+* The admin will inform him that they will be obliged to give us 10% of payment. 
+* The admin will also tell him  that they should to obliged to give us updated information about them time to time, and response quickly.   
+#### Failure Criteria : 
+* The restaurant manager is not agree to our agreement. 
+* He/she doesn’t provide right information. 
+* Network connection error. 
+### 3.1.17 Update information to Admin:
+As a restaurant manager, I have to inform update information time to time o Admin, so that he/she can update catalogue or other things. 
+#### Acceptance criteria : 
+* The restaurant manager will inform the update information to the admin through the e-mail. Then the admin will tell maintenance officer if he has to modify the catalogue. Or take other actions according to the information.  
+#### Failure Criteria :
+* The person who provide the updated information is unknown and cheater. 
+* We are not dealing with this restaurant now. 
+* Network connection error.
+
 
 ***
 
