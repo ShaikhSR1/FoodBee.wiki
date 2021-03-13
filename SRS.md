@@ -252,6 +252,49 @@ of update or information.
 
 ### 3.1 Functional Requirements
 ***
+#### 3.1.1 Registration :
+As a customer, I want to Register an account.
+#### Acceptance Criteria :
+* People residing in Dhaka, having phone number and email can Register an account. He/she has to provide his/her full name along with address, phone number, valid email id.
+* He/she has to set a password and to confirm it he/she has to provide it twice .
+* After getting all required information from the customer, the system will provide a verification code through phone message.
+* After getting confirmation message, the customer has to validate his/her account. Then he/she finally becomes as registered customer.
+#### Failure Criteria :
+* He/she doesn’t provide the system a valid email or a correct phone number.
+* He/she doesn’t provide the same password twice.
+* He/she doesn’t validate his/her account after receiving confirmation message.
+* Network connection error.
+#### 3.1.2 Log in :
+As a customer, I need to log in, so that I can place order.
+#### Acceptance Criteria :
+* He/she has to provide a valid or phone number using which he/she has been registered along with his password.
+* Then the system will welcome him/her.
+#### Failure Criteria
+* The system will notify him/her to provide a valid email or phone number using which he/she has been registered.
+* The system will tell him/her to provide correct password.
+* The system will tell him/her to register if he/she doesn’t it yet.
+* Internet connection error.
+#### 3.1.3 View Catalogue :
+As a customer, I need to see the catalogue, so that I can choose and place order.
+#### Acceptance criteria :
+* After getting logged in, the customer will see the catalogue. In this time he/she will see those food items which are near him/her.
+* The customer can also search food according to his/her choice. Then he system will provide another catalogue having this food along with some similar foods.
+* The customer can also search restaurants to have it’s food. Then the system will provide him/her the catalogue of this restaurant and also provide a list of other restaurants.
+#### Failure Criteria :
+* Network connection error.
+* If the customer doesn’t write a valid food name or restaurant name, the system will check and try to provide him/her similar types of food items list.
+#### 3.1.4 Modify the menu:
+As a maintenance officer, I should be able to modify the menu items, add new items, delete items and update
+descriptions.
+#### Acceptance criteria :
+* After getting logged in using a valid employee id with password, the maintenance officer can add, remove or update the items which will appear in the menu displayed to customer.
+* Before displaying to the customer, the admin has to approve it first.
+#### Failure Criteria :
+* The maintenance officer is not logged in yet.
+* He updates menu with wrong information that has not been approved by the admin.
+* The maintenance officer doesn’t get database access.
+* Network connection error.
+
 ### 3.2 Non Functional Requirements
 
 * **Portability:** System running on one platform can easily be converted to run another platform.
