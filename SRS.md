@@ -336,6 +336,17 @@ As a customer, I want to cancel order.
 * If the foods will be provider within 7 days, the customer can cancel the order within 36 hours or change within 60 hours after confirming. And he/she will not get the money which was paid while confirming. If he/she is our regular customer, then he/she will get half of paid money.
 #### Failure criteria :
 * The customer can’t cancel order after confirming.
+#### 3.1.9 Shipping Info :
+As a customer, I need to provide the shipping information so that I can get food in right place.
+#### Acceptance criteria :
+* In our app or website , after placing order by the customer there will be an option to provide the shipping information.
+* After providing the shipping information, the authority checks it, contacts with the certain restaurant and then informs the delivery man.
+* Here the customer has to provide his full name, phone number, right address and a comment (optional).
+#### Failure Criteria :
+* Page Error, connect to internet.
+* Order is being cancelled
+* The given phone number is unreachable so the distributive manager is not confirmed about this order. The order will be placed in a waiting queue. If the distributive manager can’t contact with the customer within 30 minutes, the order will be cancelled.
+
 ***
 
 ### 3.2 Non Functional Requirements
