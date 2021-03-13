@@ -251,7 +251,7 @@ of update or information.
 ## Requirements
 
 ### 3.1 Functional Requirements
-***
+
 #### 3.1.1 Registration :
 As a customer, I want to Register an account.
 #### Acceptance Criteria :
@@ -294,6 +294,49 @@ descriptions.
 * He updates menu with wrong information that has not been approved by the admin.
 * The maintenance officer doesn’t get database access.
 * Network connection error.
+#### 3.1.5 Select food items :
+As a customer, I need to select food items so that I can place order.
+#### Acceptance Criteria :
+* Categorized menu with price is visible and enabled with selection choices.
+* Selected food items will be added into the cart where the total price including the delivery charge will be calculated.
+#### Failure criteria :
+* The selected items are not available. The will suggest similar food items.
+* The customer selected more foods which the certain restaurant doesn’t provide now.
+* The system will tell the customer to take less food or to wait a certain amount of time or to take similar foods from other restaurant where the food is available.
+#### 3.1.6 Review the cart before place an order :
+As a customer, I need to review the cart before place an order, so that I can change any item if I want and
+can know the total money .
+#### Acceptance Criteria :
+* After selecting the needed foods by the customer, the system will calculate total price and create a chart where the food items, their numbers, prices, restaurant names and other information will be added.
+* Then the system will display it to the customer and the customer will review it than place order .
+#### Failure Criteria :
+* The customer doesn’t select any food yet.
+* Selected foods are not available.
+* Network connection error.
+#### 3.1.7 Place order :
+As a customer, I should be able to place order.
+#### Acceptance criteria:
+* Save selected food items in Database with an order number.
+* Ask for Shipping information.
+* Ask for payment.
+* If the customer wants to order more than 50 foods of same item, then he/she has to place order before 3-4 days.
+* If the customer wants to order more than 100 foods of same item, then he/she has to place order before 7 days.
+#### Failure Criteria:
+* Network connection error.
+* The selected items are not available right now. The system will suggest similar food.
+* The customer doesn’t select any food yet.
+* He needs food quick which is not possible. He/she has to order a lot food before a certain time. Or the system will tell him/her to take the same items or about to same items from other restaurants.
+#### 3.1.8 Order cancel :
+As a customer, I want to cancel order.
+#### Acceptance criteria :
+* Before confirming order, a customer can cancel his/her order just after 5 min of placing order, if the order is about to deliver within 30 minutes.
+* If the customer confirmed order which will be delivered within 15-30 minutes, he/she can’t cancel it. He has to pay full money.
+* If he wants to change one or two items after confirming the distributive manager, he has to tell it within 1 minute. Otherwise he has to pay . If he/she is our regular customer then we will consider it. He/she can change food items within 5 min otherwise he/she has to pay .
+* If the foods will be provider within 3-4 days, the customer can cancel the order within 12 hours or change within 36 hours after confirming. And he/she will not get the money which was paid while confirming. If he/she is our regular customer, then he/she will get half of paid money.
+* If the foods will be provider within 7 days, the customer can cancel the order within 36 hours or change within 60 hours after confirming. And he/she will not get the money which was paid while confirming. If he/she is our regular customer, then he/she will get half of paid money.
+#### Failure criteria :
+* The customer can’t cancel order after confirming.
+***
 
 ### 3.2 Non Functional Requirements
 
