@@ -53,9 +53,9 @@ public class Employee
 
 
 ## Interface 
--    It should start with the uppercase letter.
+-    It should start with the uppercase letter.(ie : PascalCasing)
 -    It should be an adjective such as Runnable, Remote, ActionListener.
--    Use appropriate words, instead of acronyms.
+-    Use appropriate words, instead of acronyms. like : LogInViewInterface
 
 ```java 
 interface Printable  
