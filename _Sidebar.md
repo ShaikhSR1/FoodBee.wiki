@@ -3,7 +3,7 @@
 * [Meeting Minutes-1](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Minutes)
 * [Meeting Agenda-2](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Agenda-2)
 * [Meeting Minutes-2](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Minutes-2)
-* [Meeting Agenda for Sprint 1] (https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Agenda-for-Sprint-1)
+* [Meeting Agenda for Sprint 1](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Agenda-for-Sprint-1)
 </details>
 
 ## Coding Standards
