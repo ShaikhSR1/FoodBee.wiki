@@ -1,7 +1,7 @@
 # Meeting Agenda For Sprint 1 (FoodBee App)
 
 
-**Date/Location: 26-December-2021 at 8:00 pm using the following Zoom link.**
+**Date/Location: 01 January 2022 at 10:00 pm using the following Zoom link.**
 https://zoom.us/j/98209031182?pwd=bmtjamw5OFcwbk5naXpJNFh3ajNPUT09 
 
 ### Information Updates/Reminders
