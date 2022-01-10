@@ -13,6 +13,8 @@
 * [Meeting Minutes for Daily Scrum 3](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Minutes-for-Daily-Scrum-3)
 * [Meeting Agenda for Sprint 2](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Agenda-for-Sprint-2)
 * [Meeting Minutes for Sprint 2](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Minutes-for-Sprint-2)
+* [Meeting Agenda for Daily Scrum 2](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Agenda-for-Daily-Scrum-2)
+* [Meeting Minutes for Daily Scrum 2](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Minutes-for-Daily-Scrum-2)
 </details>
 
 ## Coding Standards
