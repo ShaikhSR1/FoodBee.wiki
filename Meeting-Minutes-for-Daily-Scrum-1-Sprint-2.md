@@ -15,7 +15,6 @@
 
 ***
 
-
 ### Actions
 
 +    NT Created a collection **OrderInfo** under FoodBee and Completed UI design for **View Order List**. She is doing coding part using **MVC** Architectural Pattern.
