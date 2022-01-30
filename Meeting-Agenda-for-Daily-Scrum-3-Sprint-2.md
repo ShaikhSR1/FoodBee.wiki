@@ -1,8 +1,16 @@
 # Meeting Agenda For Daily Scrum 3 Meeting on Sprint 2 (FoodBee App)
 
 
-**Date/Location: 15 January 2022 at 07:00 pm using the following Zoom link.**
-https://zoom.us/j/91580585271?pwd=QU1xZ0RPMkVlKzFXYVNPaHJKWW9Ydz09
+
+
+**Topic: Sprint 2 Scrum Meeting 3**
+
+Time: Jan 30, 2022 10:00 PM
+
+Join Zoom Meeting
+https://us04web.zoom.us/j/78725658425?pwd=oxz281Mf-UK2jACYVa5XNFxuTe5EgF.
+
+
 
 ### Information Updates/Reminders
 
