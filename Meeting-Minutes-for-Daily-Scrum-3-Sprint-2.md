@@ -26,7 +26,7 @@
 ## AAS
 +   has done unit testing on all methods. All methods are OK.
 ## JFA
-+   has been tried to do unit testing on all methods. But failed.
++   has been tried to do unit testing on all methods. But failed. She is trying to solve this error.
 
 ***
 
