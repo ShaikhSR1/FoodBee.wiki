@@ -15,7 +15,7 @@
 * [Meeting Agenda for Daily Scrum 4 - Sprint 2](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Agenda-For-Daily-Scrum-4-Meeting-on-Sprint-2)
 * [Meeting Minutes for Daily Scrum 4 - Sprint 2](https://github.com/ShaikhSR1/FoodBee/wiki/Meeting-Minutes-for-Daily-Scrum-4-Sprint-2)
 </details>
-=
+
 
 ## Coding Standards
 * [Naming Covention](https://github.com/ShaikhSR1/FoodBee/wiki/Naming-Variables-&-Other-Java-Features)
