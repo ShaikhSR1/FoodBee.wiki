@@ -24,7 +24,7 @@
 ## AUR
 +   has done unit testing on all methods. All methods are OK.
 ## AAS
-+   has done unit testing on all methods. All methods are OK.
++   has done unit testing on all methods. All methods are OK. In some method fetching data from database is not working.
 ## JFA
 +   has been tried to do unit testing on all methods. But failed. She is trying to solve this error.
 
